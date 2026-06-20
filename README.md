@@ -47,7 +47,7 @@ Radi kroz njih redom (preporučeno) ili skoči na ono što ti treba odmah.
 
 **Opcija A — Git clone** (ako imaš Git):
 ```bash
-git clone https://github.com/tvoj-username/gtm-strategist-sr.git
+git clone https://github.com/banex-stack/GTM-strategy-infra.git
 cd gtm-strategist-sr
 ```
 
